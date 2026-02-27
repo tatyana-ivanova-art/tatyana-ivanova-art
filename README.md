@@ -1,16 +1,18 @@
-## Hi there 👋
+## Привет! 
 
-<!--
-**tatyana-ivanova-art/tatyana-ivanova-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я Junior Frontend Developer.
 
-Here are some ideas to get you started:
+## Технологии
+- HTML
+- CSS (Flexbox, Grid)
+- JavaScript
+- Figma
+- Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Сейчас изучаю
+- Углубленный JavaScript
+- React
+
+## Связь
+Email: athgimff@gmail.com
+Telegram: @d_mottshkm
